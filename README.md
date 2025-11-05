@@ -1,11 +1,11 @@
-<div align="center">
+# YouTube Stats Viewer
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## IMPORTANT DEVELOPMENT POLICY
 
-  <h1>Built with AI Studio</h2>
+**DO NOT USE ANY AI (e.g., Gemini/GenAI) FOR DATA FETCHING.**
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This application must exclusively use the official, direct **YouTube Data API** for all data retrieval and presentation. Any implementation that uses an AI as a proxy, for data generation, or for estimation is strictly forbidden.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+This policy is in place to guarantee data integrity, accuracy, and reliability.
 
-</div>
+**This note must not be removed from the README.**

@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Stats Viewer (YouTube Data API v3 required)",
+  "description": "A tool to fetch and analyze real-time public YouTube video statistics for any search term by querying the YouTube API.",
+  "requestFramePermissions": []
+}
